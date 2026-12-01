@@ -28,17 +28,6 @@ Built using Python, Scikit-learn, FastAPI, and a responsive HTML, CSS, and JavaS
 | Pandas & NumPy | Data processing |
 | HTML, CSS, JavaScript | Frontend |
 
-## Model Performance
-
-The deployed Random Forest model achieved the following results on the test dataset:
-
-| Metric | Score |
-|---|---:|
-| Accuracy | 67.02% |
-| Macro F1-score | 65.42% |
-
-The model uses five basic numerical features. Its predictions are estimates, not a definitive measure of password security.
-
 ## Project Structure
 
 ```text
@@ -152,12 +141,3 @@ Do not use real or personal passwords for testing.
 - Expand model evaluation
 - Improve prediction reliability
 
-## Author
-
-**Eman Tajamul**
-
-GitHub: [EmaanTajamul](https://github.com/EmaanTajamul)
-
----
-
-If you find this project interesting, feel free to explore the repository!
